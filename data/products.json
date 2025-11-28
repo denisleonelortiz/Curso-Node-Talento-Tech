@@ -1,0 +1,50 @@
+[
+    {
+        "id": "1",
+        "name": "product1",
+        "category": "electronic",
+        "state": "new" 
+    },
+     {
+        "id": "2",
+        "name": "product2",
+        "category": "electronic",
+        "state": "used" 
+    },
+     {
+        "id": "3",
+        "name": "product3",
+        "category": "home",
+        "state": "new" 
+    },
+     {
+        "id": "4",
+        "name": "product4",
+        "category": "home",
+        "state": "used" 
+    },
+     {
+        "id": "5",
+        "name": "product5",
+        "category": "garden",
+        "state": "new" 
+    },
+     {
+        "id": "6",
+        "name": "product6",
+        "category": "garden",
+        "state": "new" 
+    },
+     {
+        "id": "7",
+        "name": "product7",
+        "category": "sport",
+        "state": "new" 
+    },
+     {
+        "id": "8",
+        "name": "product8",
+        "category": "sport",
+        "state": "used" 
+    }
+]
