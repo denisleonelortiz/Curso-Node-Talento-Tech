@@ -5,10 +5,10 @@ import { authentication } from "../middlewares/authentication.js"
 
 const router = express.Router()
 
-router.get("/all", getAllProducts)
-router.get("/:id", getProductById)
+router.get("/products", getAllProducts)
+router.get("/products/:id", getProductById)
 router.get("/", getProductByCategory)
-router.post("/", authentication, addProduct)
-router.delete("/:id", authentication, deleteProduct)
+router.post("/products/create", authentication, addProduct)
+router.delete("/products/:id", authentication, deleteProduct)
 
 export default router

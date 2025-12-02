@@ -20,7 +20,7 @@ app.get("/json",(req, res)=> {
     res.send("Devolviendo datos Json")
 })
 
-app.use("/product", productsRoutes)
+app.use("/api", productsRoutes)
 app.use("/auth", authRouter)
 
 
